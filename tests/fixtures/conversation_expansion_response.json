@@ -1,0 +1,65 @@
+{
+  "description": "Sample X API response for conversation expansion - additional tweets found in same conversation",
+  "data": [
+    {
+      "id": "1768100000000000000",
+      "text": "Thread on my current reading list for Cold War diplomacy research.",
+      "author_id": "1234567890",
+      "created_at": "2024-03-17T10:00:00.000Z",
+      "conversation_id": "1768100000000000000",
+      "public_metrics": {
+        "like_count": 245,
+        "retweet_count": 67,
+        "reply_count": 15,
+        "quote_count": 8
+      }
+    },
+    {
+      "id": "1768100100000000000",
+      "text": "1/ \"Deadly Gambits\" by Strobe Talbott",
+      "author_id": "1234567890",
+      "created_at": "2024-03-17T10:05:00.000Z",
+      "conversation_id": "1768100000000000000",
+      "public_metrics": {
+        "like_count": 112,
+        "retweet_count": 28,
+        "reply_count": 3,
+        "quote_count": 1
+      },
+      "referenced_tweets": [
+        {
+          "type": "replied_to",
+          "id": "1768100000000000000"
+        }
+      ]
+    },
+    {
+      "id": "1768100300000000000",
+      "text": "3/ The recent article by @securitystudies in International Security on nuclear doctrine evolution.",
+      "author_id": "1234567890",
+      "created_at": "2024-03-17T10:20:00.000Z",
+      "conversation_id": "1768100000000000000",
+      "public_metrics": {
+        "like_count": 76,
+        "retweet_count": 19,
+        "reply_count": 7,
+        "quote_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "type": "replied_to",
+          "id": "1768100200000000000"
+        },
+        {
+          "type": "quoted",
+          "id": "1768000000000000000"
+        }
+      ]
+    }
+  ],
+  "meta": {
+    "result_count": 3,
+    "next_token": null
+  },
+  "note": "Tweet 1768100300000000000 was missing from initial fetch and is now being added via expansion"
+}

@@ -1,0 +1,23 @@
+{
+  "source_tweet_id": "1768100100000000000",
+  "conversation_id": "1768100000000000000",
+  "reference_type": "book",
+  "title_candidate": "Deadly Gambits",
+  "author_candidate": "Strobe Talbott",
+  "source_candidate": "Knopf",
+  "extracted_urls": [
+    "https://www.amazon.com/Deadly-Gambits-Strobe-Talbott/dp/0394540191"
+  ],
+  "ocr_text": null,
+  "combined_text": "Thread on my current reading list for Cold War diplomacy research... 1/ \"Deadly Gambits\" by Strobe Talbott - detailed look at arms control negotiations. Shows how technical details became political symbols.",
+  "confidence_tier": "high",
+  "confidence_score": 0.92,
+  "evidence_signals": [
+    "title_in_quotes",
+    "author_name_near_title",
+    "description_matches_genre",
+    "amazon_link_corroborates",
+    "contextual_relevance_high"
+  ],
+  "short_note": "Clear book reference with title in quotes, author attribution, and corroborating Amazon link. Context matches author's research focus on Cold War diplomacy."
+}

@@ -1,0 +1,77 @@
+{
+  "description": "Sample media candidates for OCR gating tests",
+  "media_items": [
+    {
+      "owner_tweet_id": "1768100000000000000",
+      "media_key": "3_1768100000000000001",
+      "media_type": "photo",
+      "media_url": null,
+      "width": 1200,
+      "height": 1600,
+      "tweet_text": "Thread on my current reading list for Cold War diplomacy research.",
+      "thread_is_candidate": true,
+      "expected_should_run_ocr": true,
+      "expected_reasons": ["photo_media", "thread_is_candidate"]
+    },
+    {
+      "owner_tweet_id": "1772000000000000000",
+      "media_key": "3_1772000000000000001",
+      "media_type": "photo",
+      "media_url": null,
+      "width": 1600,
+      "height": 1200,
+      "tweet_text": "Here's a screenshot from the legal document showing the key clause.",
+      "thread_is_candidate": true,
+      "expected_should_run_ocr": true,
+      "expected_reasons": ["photo_media", "thread_is_candidate", "tweet_mentions_book_or_article"]
+    },
+    {
+      "owner_tweet_id": "1772000000000000000",
+      "media_key": "3_1772000000000000002",
+      "media_type": "photo",
+      "media_url": null,
+      "width": 1600,
+      "height": 1200,
+      "tweet_text": "Here's a screenshot from the legal document showing the key clause.",
+      "thread_is_candidate": true,
+      "expected_should_run_ocr": true,
+      "expected_reasons": ["photo_media", "thread_is_candidate"]
+    },
+    {
+      "owner_tweet_id": "1773000000000000000",
+      "media_key": "7_xyz123",
+      "media_type": "video",
+      "media_url": null,
+      "width": 1920,
+      "height": 1080,
+      "tweet_text": "Watch this video explaining the concept",
+      "thread_is_candidate": true,
+      "expected_should_run_ocr": false,
+      "expected_reasons": ["non_photo_media"]
+    },
+    {
+      "owner_tweet_id": "1774000000000000000",
+      "media_key": "3_no_context",
+      "media_type": "photo",
+      "media_url": null,
+      "width": null,
+      "height": null,
+      "tweet_text": "Nice sunset today",
+      "thread_is_candidate": false,
+      "expected_should_run_ocr": false,
+      "expected_reasons": ["photo_media", "thread_not_candidate_and_weak_signals"]
+    },
+    {
+      "owner_tweet_id": "1775000000000000000",
+      "media_key": "3_page_scan",
+      "media_type": "photo",
+      "media_url": null,
+      "width": 1200,
+      "height": 1600,
+      "tweet_text": "Page 45 from the bibliography section",
+      "thread_is_candidate": false,
+      "expected_should_run_ocr": true,
+      "expected_reasons": ["photo_media", "tweet_mentions_book_or_article"]
+    }
+  ]
+}

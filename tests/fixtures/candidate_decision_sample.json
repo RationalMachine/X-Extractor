@@ -1,0 +1,13 @@
+{
+  "target_id": "1768100000000000000",
+  "target_type": "thread",
+  "is_candidate": true,
+  "score": 0.87,
+  "reasons": [
+    "multiple_cue_words",
+    "high_engagement_ratio",
+    "authoritative_domain_links",
+    "media_present"
+  ],
+  "notes": "Thread contains multiple book citations and academic domain links. Author has established credibility in geopolitical history space. High engagement suggests quality content."
+}

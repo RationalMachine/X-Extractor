@@ -1,0 +1,89 @@
+{
+  "data": [
+    {
+      "id": "1767890123456789012",
+      "text": "Finally got around to reading \"The Guns of August\" by Barbara Tuchman. https://t.co/booklink",
+      "created_at": "2024-03-15T14:30:00.000Z",
+      "conversation_id": "1767890123456789012",
+      "lang": "en",
+      "author_id": "1234567890",
+      "public_metrics": {
+        "like_count": 127,
+        "retweet_count": 34,
+        "reply_count": 12,
+        "quote_count": 5
+      },
+      "entities": {
+        "urls": [
+          {
+            "start": 74,
+            "end": 92,
+            "url": "https://t.co/booklink",
+            "expanded_url": "https://www.amazon.com/Guns-August-Barbara-W-Tuchman/dp/034538623X",
+            "display_url": "amazon.com/Guns-August-Ba..."
+          }
+        ]
+      }
+    },
+    {
+      "id": "1768001234567890123",
+      "text": "Interesting new paper on great power competition frameworks.",
+      "created_at": "2024-03-16T09:15:22.000Z",
+      "conversation_id": "1768001234567890123",
+      "lang": "en",
+      "author_id": "1234567890",
+      "public_metrics": {
+        "like_count": 89,
+        "retweet_count": 23,
+        "reply_count": 8,
+        "quote_count": 3
+      },
+      "referenced_tweets": [
+        {
+          "type": "quoted",
+          "id": "1767950000000000000"
+        }
+      ],
+      "attachments": {
+        "media_keys": [
+          "3_1768001234567890000"
+        ]
+      }
+    },
+    {
+      "id": "1768100000000000001",
+      "text": "@diplohistorian Great thread on Cold War reading list!",
+      "created_at": "2024-03-17T10:05:00.000Z",
+      "conversation_id": "1768100000000000000",
+      "lang": "en",
+      "author_id": "1234567890",
+      "public_metrics": {
+        "like_count": 45,
+        "retweet_count": 12,
+        "reply_count": 3,
+        "quote_count": 0
+      },
+      "referenced_tweets": [
+        {
+          "type": "replied_to",
+          "id": "1768100000000000000"
+        }
+      ]
+    }
+  ],
+  "includes": {
+    "media": [
+      {
+        "media_key": "3_1768001234567890000",
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/image.jpg",
+        "width": 1200,
+        "height": 800
+      }
+    ]
+  },
+  "meta": {
+    "result_count": 3,
+    "next_token": "abc123"
+  }
+}

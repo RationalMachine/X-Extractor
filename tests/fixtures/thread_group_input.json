@@ -1,0 +1,104 @@
+{
+  "description": "Sample input for thread grouping - multiple tweets across two conversations",
+  "tweets": [
+    {
+      "tweet_id": "1768100000000000000",
+      "conversation_id": "1768100000000000000",
+      "author_handle": "diplohistorian",
+      "created_at": "2024-03-17T10:00:00Z",
+      "full_text": "Thread on my current reading list for Cold War diplomacy research. Several of these have been transformative.",
+      "lang": "en",
+      "is_reply": false,
+      "is_quote_tweet": false,
+      "has_media": true,
+      "media_keys": ["3_1768100000000000001"],
+      "media_types": ["photo"],
+      "urls": [],
+      "like_count": 245,
+      "repost_count": 67,
+      "reply_count": 15,
+      "quote_count": 8
+    },
+    {
+      "tweet_id": "1768100100000000000",
+      "conversation_id": "1768100000000000000",
+      "author_handle": "diplohistorian",
+      "created_at": "2024-03-17T10:05:00Z",
+      "full_text": "1/ \"Deadly Gambits\" by Strobe Talbott - detailed look at arms control negotiations.",
+      "lang": "en",
+      "is_reply": true,
+      "in_reply_to_tweet_id": "1768100000000000000",
+      "in_reply_to_user_handle": "diplohistorian",
+      "is_quote_tweet": false,
+      "has_media": false,
+      "urls": ["https://www.amazon.com/Deadly-Gambits-Strobe-Talbott/dp/0394540191"],
+      "like_count": 112,
+      "repost_count": 28,
+      "reply_count": 3,
+      "quote_count": 1
+    },
+    {
+      "tweet_id": "1768100200000000000",
+      "conversation_id": "1768100000000000000",
+      "author_handle": "diplohistorian",
+      "created_at": "2024-03-17T10:12:00Z",
+      "full_text": "2/ \"The Craft of International History\" by Marc Trachtenberg - methodological bible for archival research.",
+      "lang": "en",
+      "is_reply": true,
+      "in_reply_to_tweet_id": "1768100100000000000",
+      "in_reply_to_user_handle": "diplohistorian",
+      "is_quote_tweet": false,
+      "has_media": false,
+      "urls": ["https://www.jstor.org/stable/10.7591/j.ctt1g69x9q"],
+      "like_count": 98,
+      "repost_count": 31,
+      "reply_count": 5,
+      "quote_count": 2
+    },
+    {
+      "tweet_id": "1769000000000000000",
+      "conversation_id": "1769000000000000000",
+      "author_handle": "diplohistorian",
+      "created_at": "2024-03-20T14:30:00Z",
+      "full_text": "Just finished an excellent article on nuclear deterrence theory. The author argues that MAD is misunderstood.",
+      "lang": "en",
+      "is_reply": false,
+      "is_quote_tweet": true,
+      "quoted_tweet_id": "1768990000000000000",
+      "has_media": false,
+      "urls": [],
+      "like_count": 156,
+      "repost_count": 42,
+      "reply_count": 18,
+      "quote_count": 5
+    },
+    {
+      "tweet_id": "1769000100000000000",
+      "conversation_id": "1769000000000000000",
+      "author_handle": "diplohistorian",
+      "created_at": "2024-03-20T14:35:00Z",
+      "full_text": "The key insight is that stability requires credible commitments, not just mutual vulnerability.",
+      "lang": "en",
+      "is_reply": true,
+      "in_reply_to_tweet_id": "1769000000000000000",
+      "in_reply_to_user_handle": "diplohistorian",
+      "is_quote_tweet": false,
+      "has_media": false,
+      "urls": [],
+      "like_count": 89,
+      "repost_count": 23,
+      "reply_count": 7,
+      "quote_count": 1
+    }
+  ],
+  "expected_groups": {
+    "1768100000000000000": {
+      "tweet_count": 3,
+      "root_tweet_id": "1768100000000000000"
+    },
+    "1769000000000000000": {
+      "tweet_count": 2,
+      "has_quoted_tweet": true
+    }
+  }
+}
